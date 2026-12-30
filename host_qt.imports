@@ -1,0 +1,26 @@
+# The unit's Qt 5.1, the handful of calls this app's host makes (MSVC export names).
+# From OpenIHU's qmlhost, MIT (X119), plus setProperty and rootObject so the host can tell
+# the QML page what it knows.
+@dll Qt5Core.dll
+??1QString@@QAA@XZ
+?fromWCharArray@QString@@SA?AV1@PBGH@Z
+??1QUrl@@QAA@XZ
+?fromLocalFile@QUrl@@SA?AV1@ABVQString@@@Z
+?setProperty@QObject@@QAA_NPBDABVQVariant@@@Z
+??0QVariant@@QAA@H@Z
+??0QVariant@@QAA@ABVQString@@@Z
+??1QVariant@@QAA@XZ
+@dll Qt5Gui.dll
+??0QGuiApplication@@QAA@AAHPAPADH@Z
+?exec@QGuiApplication@@SAHXZ
+?show@QWindow@@QAAXXZ
+?showFullScreen@QWindow@@QAAXXZ
+?setGeometry@QWindow@@QAAXHHHH@Z
+@dll Qt5Qml.dll
+?addImportPath@QQmlEngine@@QAAXABVQString@@@Z
+@dll Qt5Quick.dll
+??0QQuickView@@QAA@PAVQWindow@@@Z
+?setSource@QQuickView@@QAAXABVQUrl@@@Z
+?setResizeMode@QQuickView@@QAAXW4ResizeMode@1@@Z
+?engine@QQuickView@@QBAPAVQQmlEngine@@XZ
+?rootObject@QQuickView@@QBAPAVQQuickItem@@XZ

@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "name": "SensusICCOA",
+  "discoverable": true,
+  "apps": [
+    {
+      "id": "0x000000EA",
+      "name": "SensusICCOA",
+      "version": "0.1.0",
+      "versionCode": 1,
+      "summary": "ICCOA CarLink on the whole centre screen.",
+      "author": "SensusPlay",
+      "url": "packages/0x000000EA-0.1.0.zip",
+      "size": 23956,
+      "sha256": "19bdf174187f48f720a5d863aab03db63899cbd279fe982fdc19b464fd374ef1",
+      "ihu": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "0x000000EB",
+      "name": "SensusICCOA Probe",
+      "version": "0.1.0",
+      "versionCode": 1,
+      "summary": "Asks what the unit's USB driver lets be sent to a phone.",
+      "author": "SensusPlay",
+      "url": "packages/0x000000EB-0.1.0.zip",
+      "size": 24837,
+      "sha256": "2f1bec0e4f4e025b0dfb4761bb3bf4cf1210d3643230a5fcba19cb61d8cd3d6a",
+      "ihu": [
+        "3.2"
+      ]
+    }
+  ]
+}

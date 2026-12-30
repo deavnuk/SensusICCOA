@@ -1,0 +1,2 @@
+# only to build the programs for the unit:
+ziglang==0.17.1

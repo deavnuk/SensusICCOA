@@ -1,0 +1,23 @@
+SensusICCOA. Copyright (c) 2026. GNU General Public License v3.0 or later (LICENSE.txt). No warranty.
+
+The protocol facts in core/ and src/probe.c were learnt from the open-source Touareg ICCOA
+implementation, luanqibazao0123-bot/touareg-iccoa (GPL-2.0), and from its documentation and
+notes. No source file of that project is copied or adapted here: the code in core/ is
+written anew for this program. The facts taken are the shape of the messages on the wire,
+the numbers in them (ports, CRC, key sizes) and the behaviours that were found the hard way
+and are described in the comments.
+
+Build tools, the division runtime and the runtime library from SensusAndroidAutoPlus and
+SensusCarPlay-Source by aaayd, klusekP (GPL-3.0): ihu/toolchain.py, ihu/divide.s, ihu/thread.s,
+ihu/manifest.py, ihu/applog.h, ihu/coredll_auto.spec, ihu/libc.
+
+Runtime from OpenIHU by X119, MIT (ihu/openihu/LICENSE).
+
+Cryptography: BearSSL by Thomas Pornin, MIT (third_party/bearssl/LICENSE.txt).
+
+The USB facts in src/probe.c (aoap.dll's ioctl codes, UsbDummyClient.dll's DUM0: device info
+layout) were read from SensusAndroidAutoPlus's src/usb.c, GPL-3.0.
+
+This program is not affiliated with Volvo, Apple, Google, Xiaomi, OPPO, vivo or the ICCOA
+alliance. "CarPlay", "Android Auto", "CarWith", "Car+" and "Jovi InCar" are trademarks of
+their owners.
